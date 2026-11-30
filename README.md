@@ -8,8 +8,8 @@
 
 # Rüzgâr gücü tahmininde zamansal sızıntının ölçülmesi — kod paketi
 
-Makale: *Ayrıştırma tabanlı rüzgâr gücü tahmininde zamansal (ileri-bakış) sızıntının nicelleştirilmesi*
-(Gökhan Gülmez, Kadir Sarıkaya — Tokat Gaziosmanpaşa Üniversitesi). Veri: SDWPF (Zhou vd., *Sci Data* 11:649, 2024).
+Makale (güncel): *Making leakage-free wind power forecasting affordable: a low-latency causal filter bank and a training-free causality probe*
+(Gökhan Gülmez, Kadir Sarıkaya — Tokat Gaziosmanpaşa Üniversitesi). Aşağıdaki tablo ve bölüm numaraları ilk makalenin (v1) numaralandırmasıdır; güncel makale için `README_v2.md` kullanılır. Veri: SDWPF (Zhou vd., *Sci Data* 11:649, 2024).
 
 Bu paket makaledeki **tüm sayıları** üretir. Makaledeki hiçbir sayı elle yazılmamalı; ilgili betik çıktısından alınmalıdır.
 
@@ -127,7 +127,7 @@ Paket, makale sonuçlarını üreten Colab defterlerinden (`notebooks/orijinal_d
 
 ## Lisans / atıf
 
-Kod MIT lisansı altındadır (LICENSE). Atıf için CITATION.cff dosyasına bakınız. Makalenin gönderildiği sürüm, v2.0-RE-gonderim etiketiyle işaretlidir.
+Kod MIT lisansı altındadır (LICENSE). Atıf için CITATION.cff dosyasına bakınız. Makalenin gönderildiği sürüm, v2.1-RE-gonderim etiketiyle işaretlidir.
 
 ## Nisan 2020 boşluğu duyarlılık sonucu
 
